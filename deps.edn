@@ -1,8 +1,8 @@
 {:paths ["src" "resources"]
  :deps {org.clojure/clojure {:mvn/version "1.12.8"}
-        org.replikativ/datahike {:mvn/version "0.8.1918"}
-        org.replikativ/konserve-jdbc {:mvn/version "0.2.102"}
-        org.xerial/sqlite-jdbc {:mvn/version "3.49.1.0"}}
+        org.replikativ/datahike {:mvn/version "0.8.1927"}
+        org.replikativ/konserve-jdbc {:mvn/version "0.2.104"}
+        org.xerial/sqlite-jdbc {:mvn/version "3.55.0.0"}}
  :aliases
  {:run-m {:main-opts ["-m" "datahike-migration.core"]}
   :build {:deps {io.github.clojure/tools.build
